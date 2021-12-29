@@ -1,0 +1,2 @@
+# ED worksheet link team 12
+https://www.google.com/url?sa=t&source=web&rct=j&url=https://www.researchgate.net/publication/318988073_SOLAR_SEED_SOWING_MACHINE&ved=2ahUKEwisjo-4roT1AhVST2wGHQ5UBIQQFnoECAQQBQ&usg=AOvVaw0P06PCiGfzQnlaUNuZNe_p
