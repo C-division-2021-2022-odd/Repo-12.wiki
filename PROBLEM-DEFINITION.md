@@ -3,13 +3,26 @@ Sowing of seeds requires manpower and thus reduces efficiency.Design a solution 
 
 ##  PROBLEM DEFINATION
 1. Need statement: Automatic Seed sowing bot
-1. Designer: Shrivatsa,Mansi,Pooija,Sammrudhi
+1. Designer: Sammrudhi,Shrivatsa,Manasi,Pooja
 1. client:
 1. User:Teachers
 
 |SL no|Questions|Answers|Objective|Constraints|Functions|
 |-----|---------|-------|---------|-----------|---------|
-|1|
+|1|What should be the size of seed sowing bot?|2X2X2ft| |yes| |
+|2|What should be the budget?|5000/-| |yes| |
+|3|Should it be autonomous or remote control?|remote controlled|yes| | |
+|4|Should it work on solar or battery?|Battery operated|yes| | |
+|5|What should be the gap between the seeds sown?|20-25 cms| |yes| |
+|6|What type of seeds should be sowed?|groundnut| |yes| |
+|7|What should be the storage capacity?|100-200 gms| |yes| |
+|8|Should it alert before completing?|yes| | |yes|
+|9|What should be the depth of sowing?| |yes| |
+|10|What should be the weight of the bot?|less than 2kg| |yes| |
+|11|Should it be portable?|yes|yes| | |
+|12|What should be the colour?|black and grey|yes| | |
+|13|What are the other features ecpected?|cover the seeds after sowing| | |yes|
+|14|what should be the deadline?|90 days| |yes| |
 
 
 ##  OBJECTIVES
