@@ -1,4 +1,4 @@
-Welcome to the Repo-12 wiki!
+
 
 |Sl.no.|Project or Idea|Functions or Working|Components|Mechanism orPrinciple|Link or Cite|Team member roll num and name|
 |------|---------------|--------------------|----------|---------------------|------------|-----------------------------|
