@@ -18,7 +18,7 @@ Sowing of seeds requires manpower and thus reduces efficiency.Design a solution 
 |7|What should be the storage capacity?|100-200 gms| |yes| |
 |8|Does it have to alert at set timer?|yes after every 15 minutes| | |yes|
 |9|What should be the depth of sowing?|2-3 cm| |yes| |
-|10|What should be the weight of the bot?|less than 2kg| |yes| |
+|10|What should be the weight of the bot?|light weight| |yes| |
 |11|Should it be portable?|yes|yes| | |
 |12|should it detect and avoid obstacles?|yes|yes| | |
 |13|What are the other features expected?|Plough the soil and cover the seeds after sowing| | |yes|
@@ -42,7 +42,7 @@ Build a automatic seed sowing bot which can sow seeds.It should be light weight 
 
 
 ### Problem definition 1.2 
-Build a automatic seed sowing bot which can sow seeds.It should be light weight and portable.It"s size should be 2ftx2ftx2ft and should cost less than Rs5000.It should work on battery and should be remotely controlled.
+Design a automatic seed sowing bot which can sow seeds and meter them at 20 cm gap.It should be light weight and portable.It"s dimensions should be 2ftx2ftx2ft and should cost less than 5000/-.It should work on battery and should be remotely controlled.
 
 
 ## FUNCTIONS
@@ -54,7 +54,7 @@ Build a automatic seed sowing bot which can sow seeds.It should be light weight 
 1. Alert after every 15 minutes
 
 ### Problem Definition 1.3
-Build a automatic seed sowing bot which can sow seeds.It should be light weight and portable.It"s size should be 2ftx2ftx2ft and should cost less than Rs5000.It should work on battery and should be remotely controlled.It can detect obstacles and meters the seed with gap of 20 cm.It can plough and cover the soil and can control the depth.It can alert after every 15 minutes.
+Design an automatic seed sowing bot which can sow seeds and meter them at 20 cm gap.It should be light weight and portable.It"s dimensions should be 2ftx2ftx2ft and should cost less than Rs5000.It should work on battery and should be remotely controlled.It can detect obstacles and meters the seed with gap of 20 cm.It can plough and cover the soil and can control the depth.It can alert after every 15 minutes.
 
  
 
