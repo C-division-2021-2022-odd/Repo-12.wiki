@@ -7,6 +7,9 @@ Sowing of seeds requires manpower and thus reduces efficiency.Design a solution 
 1. client:
 1. User:
 
+|SL no|Questions|Answers|Objective|Constraints|Functions|
+|-----|---------|-------|---------|-----------|---------|
+|1|
 
 
 ##  OBJECTIVES
@@ -28,9 +31,12 @@ Build a automatic seed sowing bot which can sow fast.It should be light weight a
 
 
 ## FUNCTIONS
-Detect obstacles.
-Dispense seeds at set distance.
-Metering of seeds
+1. Detect obstacles.
+1. Metering of seeds with a gap of 20cm.
+1. Plough field
+1. Cover soil
+1. Control depth
+1. Alert before completing
  
 
 
