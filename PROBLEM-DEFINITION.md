@@ -1,7 +1,7 @@
 ##  NEED STATEMENT
 Sowing of seeds requires manpower and thus reduces efficiency.Design a solution to sow the seed automatically which reduces manpower and increases efficiency.
 
-##  PROBLEM DEFINATION
+##  PROBLEM DEFINITION
 1. Need statement: Automatic Seed sowing bot
 1. Designer: Sammrudhi,Shrivatsa,Manasi,Pooja
 1. client/guide: Ms Jyoti G
