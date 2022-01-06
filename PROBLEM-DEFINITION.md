@@ -39,10 +39,12 @@ Design a seed sowing bot which can sow seeds automatically.It should be light we
 1. Size should be 2ftx2ftx2ft
 1. It should cost within Rs 5000
 1. Sow seeds at depth 2-3 cm
+1. Should be completed within 90 days.
+1. Groundnut seed is sowed.
 
 
 ### Problem definition 1.2 
-Design a seed sowing bot which can sow seeds automatically and meter them at 20 cm gap.It should be light weight and portable.It"s dimensions should be 2ftx2ftx2ft and should cost less than 5000/-.It should work on battery and should be remotely controlled.
+Design a seed sowing bot which can sow seeds automatically and meter them at 20 cm gap.It should be light weight and portable.It"s dimensions should be 2ftx2ftx2ft and should cost less than 5000/-.It should work on battery and should be remotely controlled and completed within 90 days.Groundnut seeds are sowed.
 
 
 ## FUNCTIONS
@@ -54,7 +56,7 @@ Design a seed sowing bot which can sow seeds automatically and meter them at 20 
 1. Alert after every 15 minutes
 
 ### Problem Definition 1.3
-Design a automatic seed sowing bot which can sow seeds automatically and meter them at 20 cm gap.It should be light weight and portable.It"s dimensions should be 2ftx2ftx2ft and should cost less than 5000/-.It should work on battery and should be remotely controlled.It can detect obstacles and avoids it.It can plough and cover the soil and can control the depth.It can alert after every 15 minutes.
+Design a automatic seed sowing bot which can sow seeds automatically and meter them at 20 cm gap.It should be light weight and portable.It"s dimensions should be 2ftx2ftx2ft and should cost less than 5000/-.It should work on battery and should be remotely controlled and to be completed within 90 days.Groundnut type of seeds are sowed.It can detect obstacles and avoids it.It can plough and cover the soil and can control the depth.It can alert after every 15 minutes.
 
  
 
