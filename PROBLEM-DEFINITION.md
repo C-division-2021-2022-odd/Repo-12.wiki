@@ -32,7 +32,7 @@ Sowing of seeds requires manpower and thus reduces efficiency.Design a solution 
 * It should be remotely controlled.
 
 ### Problem definition 1.1
-Build a automatic seed sowing bot which can sow seeds.It should be light weight and portable and remotely controlled.
+Design a seed sowing bot which can sow seeds automatically.It should be light weight and portable and remotely controlled.
 
 
 ## CONSTRAINTS
@@ -42,7 +42,7 @@ Build a automatic seed sowing bot which can sow seeds.It should be light weight 
 
 
 ### Problem definition 1.2 
-Design a automatic seed sowing bot which can sow seeds and meter them at 20 cm gap.It should be light weight and portable.It"s dimensions should be 2ftx2ftx2ft and should cost less than 5000/-.It should work on battery and should be remotely controlled.
+Design a seed sowing bot which can sow seeds automatically and meter them at 20 cm gap.It should be light weight and portable.It"s dimensions should be 2ftx2ftx2ft and should cost less than 5000/-.It should work on battery and should be remotely controlled.
 
 
 ## FUNCTIONS
@@ -54,7 +54,7 @@ Design a automatic seed sowing bot which can sow seeds and meter them at 20 cm g
 1. Alert after every 15 minutes
 
 ### Problem Definition 1.3
-Design an automatic seed sowing bot which can sow seeds and meter them at 20 cm gap.It should be light weight and portable.It"s dimensions should be 2ftx2ftx2ft and should cost less than Rs5000.It should work on battery and should be remotely controlled.It can detect obstacles and meters the seed with gap of 20 cm.It can plough and cover the soil and can control the depth.It can alert after every 15 minutes.
+Design a automatic seed sowing bot which can sow seeds automatically and meter them at 20 cm gap.It should be light weight and portable.It"s dimensions should be 2ftx2ftx2ft and should cost less than 5000/-.It should work on battery and should be remotely controlled.It can detect obstacles and avoids it.It can plough and cover the soil and can control the depth.It can alert after every 15 minutes.
 
  
 
