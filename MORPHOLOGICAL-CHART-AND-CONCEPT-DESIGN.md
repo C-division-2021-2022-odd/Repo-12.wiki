@@ -2,16 +2,17 @@
 
 |SERIAL NO|SUB FUNCTIONS|MEANS 1|MEANS 2|MEANS 3|MEANS 4|
 |---------|-------------|-------|-------|-------|-------|
-|    1   |Store the seeds|cardboard box|acrylic bottle|aluminium box|wooden box|
-|    2   |detect obstacles|IR Sensor|ultrasonic sensor|PIR Sensor|LDPR|
-|    3   |Digging|plough|shovel|trowel|rake|
-|    4   |movement of bots|steel wheel|metal wheel|rubber wheel|drill ground wheel|
-|    5   |covering the soil|steel plate|wooden plank|aluminium metal|curved metal plate|
-|    6   |dropping|plastic funnel|steel funnel|aluminium funnel|conical funnel|
-|    7   |alerting|mobile notification|electric bell|beep|buzzer|
+|    1   |Store the seeds|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSds8zGx5rCnUy3OcJijOZIC0XeLO3WYhxbVA&usqp=CAU)Cardboard box|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRt94iGi0DPJaednwTUV9ZUK9ivM9fziTidA&usqp=CAU) acrylic bottle|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXeQZ7oR_XYFZAjZh5q8s8tENf70spMig_nw&usqp=CAU) aluminium box|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROZTchPQFxwDm8s-yhnJndvaTRBDjrnrvrbA&usqp=CAU) wooden box|
+|    2   |detect obstacles|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTovYWopGZFDQc_CpK3qeEXJDxD76Pf9-EGYw&usqp=CAU) IR Sensor|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWl57jSTFByZeJynTtjCKfJT5SIQ4g48fo0A&usqp=CAU) ultrasonic sensor|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHwwjetSMj4DDpI4ZDt3aJFDlGwUAk4YGPxg&usqp=CAU) PIR Sensor|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkYg_0U_vy3yovJ786wqHoKt2-2NGep4KcsQ&usqp=CAU) LDR Sensor|
+|    3   |Digging|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcZbBLoFCdLTbJ-xsyoYPU5qEFCj0NuXth-g&usqp=CAU) plough|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_2DQ9mWPQd1bMnGnCbUhJgJNN-Hx_89O68g&usqp=CAU) shovel|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTe1pKYUJEH3Go4WlFh-DdxMRfwPvyn5vpbrQ&usqp=CAU) trowel|rake|
+|    4   |movement of bots|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaWDlj9ieeJKEQO48NlkbdYQIk11sfg6xm2g&usqp=CAU) steel wheel|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVJ5PihKzhFElUpwfozPg-suC-EjEP6-0n8g&usqp=CAU) metal wheel|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB3hNvnM2cQOf8Jg4mysfAdy5s5rjtetpFpA&usqp=CAU) rubber wheel|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGp5a0zTCAHDaksDQPulh_Kj-na_YwI35Tq8zOlEJhgjePhsJlGdoc4pvuKIY7tuF3dig&usqp=CAU) drill ground wheel|
+|    5   |covering the soil|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwA9-8DMf93uOMDX1dEeiZF3gR9lSFGF1R2W66QjlyoLweUMCHryRphBqBnC2kTdp03iw&usqp=CAU) steel plate|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQy49yS6w6HVdJ907lONmufeenkFSefrFWZwg&usqp=CAU) wooden plank|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5syMFaxbnlQ7u6jE-8RubmR3P82vkeLqSsA&usqp=CAU) aluminium metal| |
+|    6   |dropping|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS985X8KZWel3lKFbLOJ7xPGmkVRdRF-c2WPA&usqp=CAU) plastic funnel|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSd2OMvPAIjRuHSNIbuTW-a6uOlHtncmQZCsQ&usqp=CAU) steel funnel|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTk2E2MApf4OTrldtC11UJhiv7eDyzIX3olbA&usqp=CAU) aluminium funnel|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTz65uNfAV5U3kj791A5M_JgXwM4gIFi1BZ3w&usqp=CAU) seed tube|
+|    7   |alerting| mobile notification|electric bell|beep|buzzer|
 
 # **ESTABLISHING FUNCTIONS**
 
 # **FUNCTION TREE**
 
 ![Blank diagram](https://user-images.githubusercontent.com/96566603/149175667-040953aa-578e-4b6a-8f9a-1bffe7a8bcad.jpeg)
+
