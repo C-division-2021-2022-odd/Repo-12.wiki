@@ -27,3 +27,6 @@
 
 ![Blank diagram](https://user-images.githubusercontent.com/96566603/149175667-040953aa-578e-4b6a-8f9a-1bffe7a8bcad.jpeg)
 # **CONCEPT DESIGN**
+Design 1-
+![seed sowing bot sketch](https://user-images.githubusercontent.com/96563745/149195624-e8c886ff-891c-4635-a92d-52063f2cbf07.jpg)
+Sammrudhi Bhadale
