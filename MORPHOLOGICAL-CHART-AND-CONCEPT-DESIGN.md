@@ -8,11 +8,22 @@
 |    4   |movement of bots|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaWDlj9ieeJKEQO48NlkbdYQIk11sfg6xm2g&usqp=CAU) steel wheel|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVJ5PihKzhFElUpwfozPg-suC-EjEP6-0n8g&usqp=CAU) metal wheel|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB3hNvnM2cQOf8Jg4mysfAdy5s5rjtetpFpA&usqp=CAU) rubber wheel|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGp5a0zTCAHDaksDQPulh_Kj-na_YwI35Tq8zOlEJhgjePhsJlGdoc4pvuKIY7tuF3dig&usqp=CAU) drill ground wheel|
 |    5   |covering the soil|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwA9-8DMf93uOMDX1dEeiZF3gR9lSFGF1R2W66QjlyoLweUMCHryRphBqBnC2kTdp03iw&usqp=CAU) steel plate|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQy49yS6w6HVdJ907lONmufeenkFSefrFWZwg&usqp=CAU) wooden plank|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5syMFaxbnlQ7u6jE-8RubmR3P82vkeLqSsA&usqp=CAU) aluminium metal| |
 |    6   |dropping|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS985X8KZWel3lKFbLOJ7xPGmkVRdRF-c2WPA&usqp=CAU) plastic funnel|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSd2OMvPAIjRuHSNIbuTW-a6uOlHtncmQZCsQ&usqp=CAU) steel funnel|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTk2E2MApf4OTrldtC11UJhiv7eDyzIX3olbA&usqp=CAU) aluminium funnel|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTz65uNfAV5U3kj791A5M_JgXwM4gIFi1BZ3w&usqp=CAU) seed tube|
-|    7   |alerting| ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoIYWEml7fhFfOOXorNeUwouSxqZhMFlhuLg&usqp=CAU)mobile notification| ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQAzkW6GhGyov60a-56ZiOzEI638L4jqWq0Q&usqp=CAU)electric bell|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQl4h1FzZD-JJnlXfhw5thU3hhnlJnl34WsbA&usqp=CAU) beep|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9zDNxA_hmHLiXAeF4sRg0BqJnKsJBM54DYA&usqp=CAU) buzzer|
+|    7   |alerting| mobile notification|electric bell|beep|buzzer|
 
 # **ESTABLISHING FUNCTIONS**
-
+|Sl no.|Functions from user action|Functions from designer action|
+|------|--------------------------|------------------------------|
+|1.|Pours seeds|Stores seeds|
+|2.|Presses button|Accepts the response|
+| | |Validate|
+| | |Start the model|
+|3.|Controls the bot remotely|Moves towards given direction|
+| | |Digs the soil|
+| | |Drops the seeds at set distances|
+| | |Detects and avoids obstacles|
+| | |Alerts after every 15 minutes|
+|4.|Stop the machine|Accepts the response|
 # **FUNCTION TREE**
 
 ![Blank diagram](https://user-images.githubusercontent.com/96566603/149175667-040953aa-578e-4b6a-8f9a-1bffe7a8bcad.jpeg)
-
+# **CONCEPT DESIGN**
