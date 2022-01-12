@@ -10,6 +10,8 @@
 |    6   |dropping|plastic funnel|steel funnel|aluminium funnel|conical funnel|
 |    7   |alerting|mobile notification|electric bell|beep|buzzer|
 
-**FUNCTION TREE**
+# **ESTABLISHING FUNCTIONS**
+
+# **FUNCTION TREE**
 
 ![Blank diagram](https://user-images.githubusercontent.com/96566603/149175667-040953aa-578e-4b6a-8f9a-1bffe7a8bcad.jpeg)
