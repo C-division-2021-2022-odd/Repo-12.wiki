@@ -32,3 +32,6 @@
 # 3.4 CONCEPT DESIGN**
 ## Design 1- Sammrudhi Bhadale
 ![seed sowing bot sketch](https://user-images.githubusercontent.com/96563745/149195624-e8c886ff-891c-4635-a92d-52063f2cbf07.jpg)
+
+## Design 2- Shrivatsa Bhavikatti
+![seed sowing bot sketch]
