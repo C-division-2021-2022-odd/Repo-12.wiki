@@ -26,29 +26,29 @@
 |Design No|Objective|Score allocated|Justification for the score|
 |---------|---------|---------------|---------------------------|
 |1|Ease of Use|-6|Difficult to use|
+||Cost|5|Feasible|
+||Maintainance|4|easily maintainable|
+||Safety|3|safe to use|
+||Portability|-9|easily portable|
+||Use of standard parts|8|parts are easily available|
+|2|Ease of Use|6||
 ||Cost|5||
-||Maintainance|4||
+||Maintainance|-4||
 ||Safety|3||
-||Portability|-9||
-||Use of standard parts|8|
-|2|Ease of Use|||
-||Cost|||
-||Maintainance|||
-||Safety|||
-||Portability|||
-||Use of standard parts|||
-|3|Ease of Use|||
-||Cost|||
-||Maintainance|||
-||Safety|||
-||Portability|||
-||Use of standard parts|||
-|4|Ease of Use|||
-||Cost|||
-||Maintainance|||
-||Safety|||
-||Portability|||
-||Use of standard parts|||
+||Portability|9||
+||Use of standard parts|8||
+|3|Ease of Use|12||
+||Cost|5||
+||Maintainance|-8||
+||Safety|3||
+||Portability|18||
+||Use of standard parts|9||
+|4|Ease of Use|0||
+||Cost|0||
+||Maintainance|0||
+||Safety|0||
+||Portability|0||
+||Use of standard parts|0||
 
 
 ## 4.4 Function Clustering 
