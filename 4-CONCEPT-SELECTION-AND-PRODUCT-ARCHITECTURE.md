@@ -12,25 +12,25 @@
 ## 4.2 PUGH Chart
 |Design objectives|Weight|Design 1|Design 2|Design 3|Design 4|
 |-----------------|------|--------|--------|--------|--------|
-|Ease of Use|6|||||
-|Cost|5|||||
-|Maintainance|4|||||
-|Safety|3|||||
-|Portability|9|||||
-|Use of standard parts|8|||||
-|Score(+)||||||
-|Score(-)||||||
-|Total||||||
+|Ease of Use|6|-|+|++|Datum|
+|Cost|5|+|+|+|Datum|
+|Maintainance|4|+|-|--|Datum|
+|Safety|3|+|+|+|Datum|
+|Portability|9|-|+|++|Datum|
+|Use of standard parts|8|+|-|+|Datum|
+|Score(+)||12|23|46|0|
+|Score(-)||15|12|8|0|
+|Total||-3|11|38|0|
 
 ## 4.3 Justification for the scores given
 |Design No|Objective|Score allocated|Justification for the score|
 |---------|---------|---------------|---------------------------|
-|1|Ease of Use|||
-||Cost|||
-||Maintainance|||
-||Safety|||
-||Portability|||
-||Use of standard parts|||
+|1|Ease of Use|-6|Difficult to use |
+||Cost|5||
+||Maintainance|4||
+||Safety|3||
+||Portability|-9||
+||Use of standard parts|8||
 
 |2|Ease of Use|||
 ||Cost|||
