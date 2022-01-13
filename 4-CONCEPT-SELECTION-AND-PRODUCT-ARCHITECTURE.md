@@ -25,7 +25,7 @@
 ## 4.3 Justification for the scores given
 |Design No|Objective|Score allocated|Justification for the score|
 |---------|---------|---------------|---------------------------|
-|1|Ease of Use|-6|Difficult to use |
+|1|Ease of Use|-6|Difficult to use|
 ||Cost|5||
 ||Maintainance|4||
 ||Safety|3||
