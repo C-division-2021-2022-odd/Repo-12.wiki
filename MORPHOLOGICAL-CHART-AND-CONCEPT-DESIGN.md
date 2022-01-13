@@ -34,7 +34,8 @@
 ![seed sowing bot sketch](https://user-images.githubusercontent.com/96563745/149195624-e8c886ff-891c-4635-a92d-52063f2cbf07.jpg)
 
 ## Design 2- Shrivatsa Bhavikatti
-![seed sowing bot sketch]
+
 
 ## Design 3- Manasi Sulebhavi
+![20220113_130654 1](https://user-images.githubusercontent.com/96572165/149288147-4812b618-4112-4bd4-a2dd-5df6b72c9603.jpg)
 
