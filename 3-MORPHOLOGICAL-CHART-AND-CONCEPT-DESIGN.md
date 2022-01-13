@@ -34,10 +34,12 @@
 ![seed sowing bot sketch](https://user-images.githubusercontent.com/96563745/149195624-e8c886ff-891c-4635-a92d-52063f2cbf07.jpg)
 
 ## Design 2- 
-![IMG-20220113-WA0003 1](https://user-images.githubusercontent.com/96572165/149291018-abd5924a-1824-4d87-9fa0-7f2e0d79bd32.jpg)
+![20220113_130654 1](https://user-images.githubusercontent.com/96572165/149288147-4812b618-4112-4bd4-a2dd-5df6b72c9603.jpg)
+
 
 ## Design 3- 
-![20220113_130654 1](https://user-images.githubusercontent.com/96572165/149288147-4812b618-4112-4bd4-a2dd-5df6b72c9603.jpg)
+![design 3](https://user-images.githubusercontent.com/96572165/149310621-e70b1b98-3209-4696-b919-78be74736944.jpeg)
+
 
 ## Design 4- 
 ![IMG-20220113-WA0005 1](https://user-images.githubusercontent.com/96572165/149292769-6fd24336-6b74-4e80-9322-8be8e578e38e.jpg)
