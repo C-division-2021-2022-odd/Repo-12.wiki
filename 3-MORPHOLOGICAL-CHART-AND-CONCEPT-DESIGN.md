@@ -1,4 +1,4 @@
-# 3.1 ESTABLISHING FUNCTIONS
+# 3.1 **ESTABLISHING FUNCTIONS**
 |Sl no.|Functions from user action|Functions from designer action|
 |------|--------------------------|------------------------------|
 |1.|Pours seeds|Stores seeds|
@@ -12,7 +12,7 @@
 | | |Alerts after every 15 minutes|
 |4.|Stop the machine|Accepts the response|
 
-# 3.2 MORPHOLOGICAL CHART**
+# 3.2 **MORPHOLOGICAL CHART**
 
 |SERIAL NO|SUB FUNCTIONS|MEANS 1|MEANS 2|MEANS 3|MEANS 4|
 |---------|-------------|-------|-------|-------|-------|
@@ -25,11 +25,11 @@
 |    7   |alerting| mobile notification|electric bell|beep|buzzer|
 
 
-# 3.3 FUNCTION TREE**
+# 3.3 **FUNCTION TREE**
 
 ![Blank diagram](https://user-images.githubusercontent.com/96566603/149175667-040953aa-578e-4b6a-8f9a-1bffe7a8bcad.jpeg)
 
-# 3.4 CONCEPT DESIGN**
+# 3.4 **CONCEPT DESIGN**
 ## Design 1- Sammrudhi Bhadale
 ![seed sowing bot sketch](https://user-images.githubusercontent.com/96563745/149195624-e8c886ff-891c-4635-a92d-52063f2cbf07.jpg)
 
