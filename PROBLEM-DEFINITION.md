@@ -25,7 +25,7 @@ Sowing of seeds requires manpower and thus reduces efficiency.Design a solution 
 |14|what should be the deadline?|90 days| |yes| |
 
 
-##  OBJECTIVES
+## 1.1 OBJECTIVES
 * The device should perform sowing seeds automatically.
 * It should be portable.
 * It should be light weight.
@@ -35,7 +35,7 @@ Sowing of seeds requires manpower and thus reduces efficiency.Design a solution 
 Design a seed sowing bot which can sow seeds automatically.It should be light weight and portable and remotely controlled.
 
 
-## CONSTRAINTS
+##  1.2 CONSTRAINTS
 1. Size should be 2ftx2ftx2ft
 1. It should cost within Rs 5000
 1. Sow seeds at depth 2-3 cm
@@ -47,7 +47,7 @@ Design a seed sowing bot which can sow seeds automatically.It should be light we
 Design a seed sowing bot which can sow seeds automatically and meter them at 20 cm gap.It should be light weight and portable.It"s dimensions should be 2ftx2ftx2ft and should cost less than 5000/-.It should work on battery and should be remotely controlled and completed within 90 days.Groundnut seeds are sowed.
 
 
-## FUNCTIONS
+## 1.3 FUNCTIONS
 1. Detect and avoid obstacles.
 1. Metering of seeds with a gap of 20cm.
 1. Digging and Ploughing field
