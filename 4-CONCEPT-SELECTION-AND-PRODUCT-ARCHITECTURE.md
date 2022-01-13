@@ -31,7 +31,7 @@
 ||Safety|3|safe to use|
 ||Portability|-9|easily portable|
 ||Use of standard parts|8|parts are easily available|
-|2|Ease of Use|6||
+|2|Ease of Use|6|Can be used easily|
 ||Cost|5|Feasible within the price range|
 ||Maintainance|-4|maintaining is difficult|
 ||Safety|3|Not needed|
@@ -44,11 +44,11 @@
 ||Portability|18|easy to lift and keep anywhere |
 ||Use of standard parts|9|easily available in market|
 |4|Ease of Use|7|easy to handle|
-||Cost|||
-||Maintainance|0||
+||Cost|Affordable within the range|
+||Maintainance|0|less required|
 ||Safety|0|Not needed|
-||Portability|0||
-||Use of standard parts|0||
+||Portability|0|Is portable|
+||Use of standard parts|0|can use other parts to repair|
 
 
 ## 4.4 Function Clustering 
