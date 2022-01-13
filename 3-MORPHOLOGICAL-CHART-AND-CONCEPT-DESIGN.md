@@ -40,4 +40,4 @@
 ![20220113_130654 1](https://user-images.githubusercontent.com/96572165/149288147-4812b618-4112-4bd4-a2dd-5df6b72c9603.jpg)
 
 ## Design 4- Pooja Talwar
-![IMG-20220113-WA0001 1](https://user-images.githubusercontent.com/96572165/149290484-2c166264-c719-4faf-aa59-fef9b4fdc14f.jpg)
+![IMG-20220113-WA0005 1](https://user-images.githubusercontent.com/96572165/149292769-6fd24336-6b74-4e80-9322-8be8e578e38e.jpg)
