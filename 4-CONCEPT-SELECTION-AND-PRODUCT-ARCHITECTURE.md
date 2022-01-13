@@ -14,13 +14,13 @@
 |-----------------|------|--------|--------|--------|--------|
 |Ease of Use|6|-|+|++|Datum|
 |Cost|5|+|+|+|Datum|
-|Maintainance|4|+|-|--|Datum|
+|Maintainance|4|+|-|-|Datum|
 |Safety|3|+|+|+|Datum|
-|Portability|9|-|+|++|Datum|
+|Portability|9|-|+|+|Datum|
 |Use of standard parts|8|+|-|+|Datum|
 |Score(+)||12|23|46|0|
-|Score(-)||15|12|8|0|
-|Total||-3|11|38|0|
+|Score(-)||15|12|4|0|
+|Total||-3|11|42|0|
 
 ## 4.3 Justification for the scores given
 |Design No|Objective|Score allocated|Justification for the score|
@@ -39,14 +39,14 @@
 ||Use of standard parts|8|easily available|
 |3|Ease of Use|12|light in weight|
 ||Cost|5|in budget|
-||Maintainance|-8|easy to maintain |
-||Safety|3|Not needed|
+||Maintainance|-4|Belt is difficult to maintain|
+||Safety|3|safe to use|
 ||Portability|18|easy to lift and keep anywhere |
 ||Use of standard parts|9|easily available in market|
 |4|Ease of Use|0|easy to handle|
 ||Cost|0|Affordable within the range|
 ||Maintainance|0|less required|
-||Safety|0|Not needed|
+||Safety|0|can be used safely|
 ||Portability|0|Is portable|
 ||Use of standard parts|0|can use other parts to repair|
 
@@ -81,14 +81,14 @@
 |Subsystem 3|Subsystem 2|Subsystem 1|Subsystem 4|
 |-----------|-----------|-----------|-----------|
 |Spatial|yes|yes|yes|
-|Data|-|-|-|
-|Material|-|||
+|Data|-|yes|-|
+|Material|-|-|-|
 
-|Subsystem 4|Subsystem 2|Subsystem 3|Subsystem 1# |
+|Subsystem 4|Subsystem 2|Subsystem 3|Subsystem 1|
 |-----------|-----------|-----------|-----------|
 |Spatial|yes|yes|yes|
-|Data||||
-|Material||||
+|Data|yes|-|-|
+|Material|-|-|yes|
 
 
 
