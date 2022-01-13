@@ -32,8 +32,8 @@
 ||Portability|-9|easily portable|
 ||Use of standard parts|8|parts are easily available|
 |2|Ease of Use|6||
-||Cost|5||
-||Maintainance|-4||
+||Cost|5|Feasible within the price range|
+||Maintainance|-4|maintaining is difficult|
 ||Safety|3||
 ||Portability|9||
 ||Use of standard parts|8||
@@ -67,22 +67,22 @@
 |Subsystem 1|Subsystem 2|Subsystem 3|Subsystem 4|
 |-----------|-----------|-----------|-----------|
 |Spatial|yes|yes|yes|
-|Data||||
-|Material||||
+|Data|-|-|-|
+|Material|-|-|yes|
 
 
 |Subsystem 2|Subsystem 1|Subsystem 3|Subsystem 4|
 |-----------|-----------|-----------|-----------|
 |Spatial|yes|yes|yes|
-|Data||||
-|Material||||
+|Data|-|-|yes|
+|Material|-|-|-|
 
 
 |Subsystem 3|Subsystem 2|Subsystem 1|Subsystem 4|
 |-----------|-----------|-----------|-----------|
 |Spatial|yes|yes|yes|
-|Data||||
-|Material||||
+|Data|-|-|-|
+|Material|-|||
 
 |Subsystem 4|Subsystem 2|Subsystem 3|Subsystem 1# |
 |-----------|-----------|-----------|-----------|
