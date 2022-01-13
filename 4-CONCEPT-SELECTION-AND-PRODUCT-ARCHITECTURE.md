@@ -30,22 +30,19 @@
 ||Maintainance|4||
 ||Safety|3||
 ||Portability|-9||
-||Use of standard parts|8||
-
+||Use of standard parts|8|
 |2|Ease of Use|||
 ||Cost|||
 ||Maintainance|||
 ||Safety|||
 ||Portability|||
 ||Use of standard parts|||
-
 |3|Ease of Use|||
 ||Cost|||
 ||Maintainance|||
 ||Safety|||
 ||Portability|||
 ||Use of standard parts|||
-
 |4|Ease of Use|||
 ||Cost|||
 ||Maintainance|||
