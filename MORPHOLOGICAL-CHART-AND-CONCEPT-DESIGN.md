@@ -35,3 +35,6 @@
 
 ## Design 2- Shrivatsa Bhavikatti
 ![seed sowing bot sketch]
+
+## Design 3- Manasi Sulebhavi
+
