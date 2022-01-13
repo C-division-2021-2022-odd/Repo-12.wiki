@@ -34,19 +34,19 @@
 |2|Ease of Use|6||
 ||Cost|5|Feasible within the price range|
 ||Maintainance|-4|maintaining is difficult|
-||Safety|3||
-||Portability|9||
-||Use of standard parts|8||
-|3|Ease of Use|12||
-||Cost|5||
-||Maintainance|-8||
-||Safety|3||
-||Portability|18||
-||Use of standard parts|9||
-|4|Ease of Use|0||
-||Cost|0||
+||Safety|3|Not needed|
+||Portability|9|can be moved in any type of soil|
+||Use of standard parts|8|easily available|
+|3|Ease of Use|12|light in weight|
+||Cost|5|in budget|
+||Maintainance|-8|easy to maintain |
+||Safety|3|Not needed|
+||Portability|18|easy to lift and keep anywhere |
+||Use of standard parts|9|easily available in market|
+|4|Ease of Use|7|easy to handle|
+||Cost|||
 ||Maintainance|0||
-||Safety|0||
+||Safety|0|Not needed|
 ||Portability|0||
 ||Use of standard parts|0||
 
