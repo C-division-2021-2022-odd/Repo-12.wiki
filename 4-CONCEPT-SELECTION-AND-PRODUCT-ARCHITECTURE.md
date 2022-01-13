@@ -43,7 +43,7 @@
 ||Safety|3|Not needed|
 ||Portability|18|easy to lift and keep anywhere |
 ||Use of standard parts|9|easily available in market|
-|4|Ease of Use|7|easy to handle|
+|4|Ease of Use|0|easy to handle|
 ||Cost|0|Affordable within the range|
 ||Maintainance|0|less required|
 ||Safety|0|Not needed|
