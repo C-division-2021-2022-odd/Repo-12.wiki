@@ -29,8 +29,9 @@
 ![Blank diagram](https://user-images.githubusercontent.com/96566603/149175667-040953aa-578e-4b6a-8f9a-1bffe7a8bcad.jpeg)
 
 # 3.4 **CONCEPT DESIGN**
-## Design 1- 
-![seed sowing bot sketch](https://user-images.githubusercontent.com/96563745/149195624-e8c886ff-891c-4635-a92d-52063f2cbf07.jpg)
+## Design 1-
+ ![seed new](https://user-images.githubusercontent.com/96563745/149868788-df4e4020-6086-44d3-bb26-9a82ba3a3800.jpg)
+
 
 ## Design 2- 
 ![20220113_130654 1](https://user-images.githubusercontent.com/96572165/149288147-4812b618-4112-4bd4-a2dd-5df6b72c9603.jpg)
