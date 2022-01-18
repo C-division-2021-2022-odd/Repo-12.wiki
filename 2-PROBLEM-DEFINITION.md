@@ -32,7 +32,7 @@ Sowing of seeds requires manpower and thus reduces efficiency.Design a solution 
 * It should be remotely controlled.
 
 ### Problem definition 1.1
-Design a seed sowing bot which can sow seeds automatically.It should be light weight and portable and remotely controlled.
+Design a seed sowing bot which can sow seeds automatically. It should be light weight and portable and remotely controlled.
 
 
 ##  1.2 CONSTRAINTS
@@ -57,7 +57,7 @@ Design a seed sowing bot which can sow seeds automatically and meter them at 10-
 1. Alert after every 15 minutes
 
 ### Problem Definition 1.3
-Design an automatic seed sowing bot which can sow seeds automatically and meter them at 10-15 cm gap. It should be light weight and portable. It"s dimensions should be 2ftx2ftx2ft and should cost less than 5000/-.It should work on battery and should be remotely controlled. Groundnut seeds are sowed. It can detect obstacles and avoids it. It can dig and plough the field. Can cover the soil and can control the depth. It can alert after the completion of the sowing.
+Design an automatic seed sowing bot which can sow seeds automatically and meter them at 10-15 cm gap. It should be light weight and portable. It"s dimensions should be 2ftx2ftx2ft and should cost less than 5000/-.It should work on battery and should be remotely controlled. Groundnut seeds are sowed. It can detect obstacles and avoids it. It can dig and plough the field. Can cover the soil and can control the depth. It can alert when the seeds in storage box get over.
 
  
 
