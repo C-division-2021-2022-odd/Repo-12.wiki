@@ -26,7 +26,6 @@
 
 # 3.3 **FUNCTION TREE**
 
-![Blank diagram](https://user-images.githubusercontent.com/96566603/149175667-040953aa-578e-4b6a-8f9a-1bffe7a8bcad.jpeg)
 
 # 3.4 **CONCEPT DESIGN**
 ## Design 1-
