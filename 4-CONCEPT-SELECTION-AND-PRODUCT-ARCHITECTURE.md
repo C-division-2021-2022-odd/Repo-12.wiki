@@ -23,6 +23,7 @@
 |Total||-3|11|42|0|
 
 ## 4.3 Selected Concept
+![final concept](https://user-images.githubusercontent.com/96563745/150289506-e7e511af-deec-4715-8fd5-ac937b2aaa3c.jpg)
 
 
 ## 4.4 Justification for the scores given
