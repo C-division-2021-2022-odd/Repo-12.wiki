@@ -22,7 +22,10 @@
 |Score(-)||15|12|4|0|
 |Total||-3|11|42|0|
 
-## 4.3 Justification for the scores given
+## 4.3 Selected Concept
+
+
+## 4.4 Justification for the scores given
 |Design No|Objective|Score allocated|Justification for the score|
 |---------|---------|---------------|---------------------------|
 |1|Ease of Use|-6|Difficult to use|
@@ -51,11 +54,11 @@
 ||Use of standard parts|0|can use other parts to repair|
 
 
-## 4.4 Function Clustering 
+## 4.5 Function Clustering 
 ![Blank diagram (2)](https://user-images.githubusercontent.com/96566603/150133972-50f1bc81-fd4a-4413-b9b1-04b7934acdf2.jpeg)
 
 
-## 4.5 Subsystem list
+## 4.6 Subsystem list
 |sl no|Subsystem|
 |-----|---------|
 |1|Storage unit|
@@ -63,7 +66,7 @@
 |3|Digging unit|
 |4|Sowing unit|
 
-## 4.6 Interaction details
+## 4.7 Interaction details
 
 |Subsystem 1|Subsystem 2|Subsystem 3|Subsystem 4|
 |-----------|-----------|-----------|-----------|
