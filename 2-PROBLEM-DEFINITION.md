@@ -53,10 +53,10 @@ Design a seed sowing bot which can sow ground seeds automatically and meter them
 1. Digging and Ploughing field
 1. Cover soil
 1. Control depth
-1. Alert when travelled set distance
+1. Indicate when completed
 
 ### Problem Definition 1.3
-Design an automatic groundnut seed sowing bot which can sow seeds automatically and meter them at 4-5 cm gap. It should be light weight and portable. It"s dimensions should be 55cmx50cmx30cm and should cost less than 5000/-.It should work on battery and should be remotely controlled. It can detect obstacles and avoids it. It can dig and plough the field. Can cover the soil and can control the depth. It can alert when travelled set distance.
+Design an automatic groundnut seed sowing bot which can sow seeds automatically and meter them at 4-5 cm gap. It should be light weight and portable. It"s dimensions should be 55cmx50cmx30cm and should cost less than 5000/-.It should work on battery and should be remotely controlled. It can detect obstacles and avoids it. It can dig and plough the field. Can cover the soil and can control the depth. It can indicate when completed.
 
  
 
