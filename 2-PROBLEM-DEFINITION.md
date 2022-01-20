@@ -13,7 +13,7 @@ Sowing of seeds requires manpower and thus reduces efficiency.Design a solution 
 |2|What should be the budget?|5000/-| |yes| |
 |3|Should it be autonomous or remote control?|remote controlled|yes| | |
 |4|Should it work on solar or battery?|Battery operated|yes| | |
-|5|What should be the gap between the seeds sown?|4-5 cms| |yes| |
+|5|What should be the gap between the seeds sown?|10-15 cms| |yes| |
 |6|What type of seeds should be sowed?|groundnut| |yes| |
 |7|What should be the storage capacity?|100-200 gms| |yes| |
 |8|Does it have to alert at set timer?|yes after every 15 minutes| | |yes|
@@ -40,7 +40,7 @@ Design a seed sowing bot which can sow seeds automatically. It should be light w
 1. It should cost within Rs 5000
 1. Sow seeds at depth 2-3 cm
 1. Groundnut seed is sowed.
-1. gap between sown seeds is 4-5 cms
+1. gap between sown seeds is 10-15 cms
 
 
 ### Problem definition 1.2 
