@@ -55,7 +55,8 @@
 
 
 ## 4.5 Function Clustering 
-![Blank diagram (2)](https://user-images.githubusercontent.com/96566603/150133972-50f1bc81-fd4a-4413-b9b1-04b7934acdf2.jpeg)
+![Blank diagram (4)](https://user-images.githubusercontent.com/96566603/150291522-2a0f1146-47c0-405e-ac48-39ef8285212b.jpeg)
+
 
 
 ## 4.6 Subsystem list
