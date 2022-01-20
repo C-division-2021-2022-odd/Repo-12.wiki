@@ -56,7 +56,7 @@
 
 
 ## 4.5 Function Clustering 
-![Blank diagram (4)](https://user-images.githubusercontent.com/96566603/150291522-2a0f1146-47c0-405e-ac48-39ef8285212b.jpeg)
+![Blank diagram (5)](https://user-images.githubusercontent.com/96566603/150313729-cad70165-2c8b-4b4b-b541-9e672b06c6dc.jpeg)
 
 
 
