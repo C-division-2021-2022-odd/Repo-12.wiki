@@ -61,12 +61,12 @@
 
 
 ## 4.6 Subsystem list
-|sl no|Subsystem|
-|-----|---------|
-|1|Storing unit|
-|2|Moving unit|
-|3|Digging unit|
-|4|Sowing unit|
+|Subsystem|
+|---------|
+|Subsystem 1 Storing unit|
+|Subsystem 2 Moving unit|
+|Subsystem 3 Digging unit|
+|Subsystem 4 Sowing unit|
 
 ## 4.7 Interaction details
 
