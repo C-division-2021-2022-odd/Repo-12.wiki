@@ -8,5 +8,6 @@
 # 5.2.1
 
 # 5.2.4 Sowing:
-![Seed sowing flowchart (1)](https://user-images.githubusercontent.com/96566603/150910444-86581622
+![Seed sowing flowchart (2)](https://user-images.githubusercontent.com/96566603/150910741-3ef1f6f6-aeaa-4d8e-bea9-aedc1eb0a647.jpeg)
+
 
