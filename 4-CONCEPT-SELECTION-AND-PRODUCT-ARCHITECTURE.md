@@ -63,34 +63,34 @@
 ## 4.6 Subsystem list
 |sl no|Subsystem|
 |-----|---------|
-|1|Storage unit|
+|1|Storing unit|
 |2|Moving unit|
 |3|Digging unit|
 |4|Sowing unit|
 
 ## 4.7 Interaction details
 
-|Subsystem 1|Subsystem 2|Subsystem 3|Subsystem 4|
+|Storing|Moving|Digging|Sowing|
 |-----------|-----------|-----------|-----------|
 |Spatial|yes|yes|yes|
 |Data|-|-|-|
 |Material|-|-|yes|
 
 
-|Subsystem 2|Subsystem 1|Subsystem 3|Subsystem 4|
+|Moving|Storing|Digging|Sowing|
 |-----------|-----------|-----------|-----------|
 |Spatial|yes|yes|yes|
 |Data|-|-|yes|
 |Material|-|-|-|
 
 
-|Subsystem 3|Subsystem 2|Subsystem 1|Subsystem 4|
+|Digging|Moving|Storing|Sowing|
 |-----------|-----------|-----------|-----------|
 |Spatial|yes|yes|yes|
 |Data|-|yes|-|
 |Material|-|-|-|
 
-|Subsystem 4|Subsystem 2|Subsystem 3|Subsystem 1|
+|Sowing|Moving|Digging|Storing|
 |-----------|-----------|-----------|-----------|
 |Spatial|yes|yes|yes|
 |Data|yes|-|-|
