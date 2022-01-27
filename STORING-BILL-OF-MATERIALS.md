@@ -6,3 +6,4 @@
 |       |screws ,bolts|-|-|15-20|
 |Sowing|wheel|acrylic|14 cm diameter|1|
 | |pir sensor|||1|
+||belt drives|||2|
