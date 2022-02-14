@@ -2,6 +2,8 @@
 ## 5.1.1 Movement
 ![Screenshot (4)](https://user-images.githubusercontent.com/96563745/153864924-e6f96cd6-0be7-4065-9077-3445cea18b73.png)
 ![Screenshot (6)](https://user-images.githubusercontent.com/96563745/153910148-b72a12d7-df99-4b19-8e8b-377b8f626c34.png)
+## 5.1.4 Sowing
+![Sowing wheel manasi](https://user-images.githubusercontent.com/96566603/153921230-a120f54b-e1ba-4ac2-bacc-ba667538849b.jpg)
 
 
 
