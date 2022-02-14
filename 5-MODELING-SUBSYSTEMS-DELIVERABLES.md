@@ -32,6 +32,7 @@
 | | |Drive motors| |30-60rpm|2|
 | | |Clamps|Metal or Acrylic| |4-5|
 | | |Wheels|Metals|3in|4|
-|Sowing|wheel|acrylic|14 cm diameter|1|
-| |ldr sensor|||1|
-||belt drives|||2|
+||Sowing|wheel|acrylic|10 cm diameter|1|
+| ||ldr sensor|||1|
+|||belt drives|||2|
+|||axle|acrylic or metal|14 cm-length and 1.4 cm-diameter|1|
