@@ -16,5 +16,10 @@
 ![Screenshot (2)](https://user-images.githubusercontent.com/96563745/153863767-14024162-d3d9-4d1b-80df-598cd7dac8aa.png)
 
 # 5.4 Bill of materials
-## 5.4.1 Movement
-|sl.no|
+|sl.no|Subsystems|Parts|Materials|Description|Quantity|
+|-----|----------|-----|---------|-----------|--------|
+|1|Movement|Chassie|acrylic or metal sheet|The main supporting frame|1|
+| | |Brackets|Metal or Brass| |5-6|
+| | |Drive motors| |30-60rpm|2|
+| | |Clamps|Metal or Acrylic| |4-5|
+| | |Wheels|Metals|3in|4|
