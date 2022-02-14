@@ -1,6 +1,6 @@
 # 5.1 **3D Modelling**
 ## 5.1.1 Movement
-![Screenshot (3)](https://user-images.githubusercontent.com/96563745/153863089-94e789ca-dc31-46a8-a16f-106a5f5543b2.png)
+
 
 
 
@@ -13,4 +13,6 @@
 
 # 5.3 Circuit diagram
 ## 5.3.1 Movement
+![Screenshot (2)](https://user-images.githubusercontent.com/96563745/153863767-14024162-d3d9-4d1b-80df-598cd7dac8aa.png)
+
 
