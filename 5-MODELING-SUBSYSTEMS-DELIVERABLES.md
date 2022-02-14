@@ -4,7 +4,7 @@
 ![Screenshot (6)](https://user-images.githubusercontent.com/96563745/153910148-b72a12d7-df99-4b19-8e8b-377b8f626c34.png)
 ## 5.1.4 Sowing
 ![Sowing wheel manasi](https://user-images.githubusercontent.com/96566603/153921230-a120f54b-e1ba-4ac2-bacc-ba667538849b.jpg)
-
+![axle of wheel](https://user-images.githubusercontent.com/96566603/153921289-89bf5052-e689-4cae-be41-cd7ea0c068b6.jpg)
 
 
 
@@ -19,6 +19,8 @@
 # 5.3 Circuit diagram
 ## 5.3.1 Movement
 ![Screenshot (2)](https://user-images.githubusercontent.com/96563745/153863767-14024162-d3d9-4d1b-80df-598cd7dac8aa.png)
+
+## 5.3.4 Sowing
 
 # 5.4 Bill of materials
 |sl.no|Subsystems|Parts|Materials|Description|Quantity|
