@@ -25,7 +25,9 @@
 
 # 5.3 Circuit diagram
 ## 5.3.1 Movement
-![Screenshot (2)](https://user-images.githubusercontent.com/96563745/153863767-14024162-d3d9-4d1b-80df-598cd7dac8aa.png)
+![Screenshot (8)](https://user-images.githubusercontent.com/96563745/154282025-94669ae9-e07a-475a-8d23-1559934af953.png)
+
+
 
 ## 5.3.4 Sowing
 ![Exquisite Esboo](https://user-images.githubusercontent.com/96566603/153930609-289de1f2-12f1-4a07-b72f-62ba1726d30a.png)
