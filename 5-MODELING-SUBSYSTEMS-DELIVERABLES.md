@@ -1,8 +1,7 @@
 # 5.1 **3D Modelling**
 ## 5.1.1 Movement
 ![Screenshot (10)](https://user-images.githubusercontent.com/96563745/154281227-dd58fdd4-c58f-44f7-9e78-4323df0918a1.png)
-
-
+![Screenshot (9)](https://user-images.githubusercontent.com/96563745/154281750-b4506a28-b9ad-4768-85b7-d6b6e3c9d167.png)
 
 ## 5.1.2
 ![WhatsApp Image 2022-02-15 at 8 05 06 AM](https://user-images.githubusercontent.com/96566603/153982545-94b985b9-d0dd-4cb4-967b-50e1ee7fc517.jpeg)
