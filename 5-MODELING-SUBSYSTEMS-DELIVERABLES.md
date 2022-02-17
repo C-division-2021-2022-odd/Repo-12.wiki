@@ -30,7 +30,7 @@
 
 # 5.3 Circuit diagram
 ## 5.3.1 Movement
-![Screenshot (8)](https://user-images.githubusercontent.com/96563745/154282025-94669ae9-e07a-475a-8d23-1559934af953.png)
+![Screenshot (19)](https://user-images.githubusercontent.com/96563745/154419260-66908026-97fd-44ef-b29d-e3ca73d9faf3.png
 
 
 
