@@ -28,9 +28,9 @@
 ![Seed sowing flowchart (2)](https://user-images.githubusercontent.com/96566603/150910741-3ef1f6f6-aeaa-4d8e-bea9-aedc1eb0a647.jpeg)
 
 
-# 5.3 Circuit diagram
+# 5.3 Circuit schematics
 ## 5.3.1 Movement
-![Screenshot (19)](https://user-images.githubusercontent.com/96563745/154419260-66908026-97fd-44ef-b29d-e3ca73d9faf3.png
+![Screenshot (19)](https://user-images.githubusercontent.com/96563745/154419260-66908026-97fd-44ef-b29d-e3ca73d9faf3.png)
 
 
 
