@@ -26,7 +26,8 @@
 
 
 ## 5.2.2 Storing:
-![Screenshot 2022-02-22 101401](https://user-images.githubusercontent.com/96565243/155064706-9fd947cd-be2a-4a88-ad76-26896428ca09.png)
+![storing screenshot](https://user-images.githubusercontent.com/96565243/155069135-7580dacb-b6f1-4390-8e4a-2b2d801bccde.png)
+
 
 
 
@@ -58,7 +59,7 @@
 | ||ldr sensor|||1|
 |||belt drives|||2|
 |||axle|acrylic or metal|14 cm-length and 1.4 cm-diameter|1|
-|3|Storing|Container|Acrylic Box,Acrylic sheets|20cmx10cmx20cm|1|
+|3|Storing|Container|Acrylic Box,Acrylic sheets|20cmx15cmx20cm|1|
 | |     |Funnel|Steel funnel|6cm-Diameter,5cm tall,3cm stem|1|
 | |     |screws ,bolts|-|2.5-3mm diameter|15-20|
 
