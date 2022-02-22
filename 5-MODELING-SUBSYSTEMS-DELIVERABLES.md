@@ -52,17 +52,11 @@
 | | |Drive motors| |30-60rpm|2|
 | | |Clamps|Metal or Acrylic| |4-5|
 | | |Wheels|Metals|3in|4|
-|4|Sowing|wheel|acrylic|10 cm diameter|1|
+|2|Sowing|wheel|acrylic|10 cm diameter|1|
 | ||ldr sensor|||1|
 |||belt drives|||2|
 |||axle|acrylic or metal|14 cm-length and 1.4 cm-diameter|1|
-
-
-# 5.4.2 Bill of materials(Storing)
-# Bill of materials
-|Subsystem|Parts|Materials|Description|Quantity|
-|---------|-----|---------|-----------|--------|
-|Storing|Container|Acrylic Box,Acrylic sheets|20cmx10cmx20cm|1|
-|       |Funnel|Steel funnel|6cm-Diameter,5cm tall,3cm stem|1|
-|       |screws ,bolts|-|2.5-3mm diameter|15-20|
+|3|Storing|Container|Acrylic Box,Acrylic sheets|20cmx10cmx20cm|1|
+| |     |Funnel|Steel funnel|6cm-Diameter,5cm tall,3cm stem|1|
+| |     |screws ,bolts|-|2.5-3mm diameter|15-20|
 
