@@ -26,6 +26,8 @@
 
 
 ## 5.2.2 Storing:
+![Screenshot 2022-02-22 101401](https://user-images.githubusercontent.com/96565243/155064706-9fd947cd-be2a-4a88-ad76-26896428ca09.png)
+
 
 
 
