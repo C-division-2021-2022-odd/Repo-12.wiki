@@ -34,7 +34,7 @@
 
 
 ## 5.2.4 Sowing:
-![Seed sowing flowchart (3)](https://user-images.githubusercontent.com/96566603/155358409-250ee2a5-3cb1-4523-a7fa-2d0dc7c20c8f.jpeg)
+
 
 
 
