@@ -8,7 +8,7 @@
 
 
 
-## 5.1.2
+## 5.1.2 Digging
 ![WhatsApp Image 2022-02-15 at 8 05 06 AM](https://user-images.githubusercontent.com/96566603/153982545-94b985b9-d0dd-4cb4-967b-50e1ee7fc517.jpeg)
 
 ## 5.1.3 Storing
@@ -39,7 +39,7 @@
 
 
 
-## 5.2.4 Sowing:
+## 5.2.3 Sowing:
 ![Seed sowing flowchart (4)](https://user-images.githubusercontent.com/96566603/155361268-f2e48d49-e522-4e01-9a66-f88e8a363a29.jpeg)
 
 
