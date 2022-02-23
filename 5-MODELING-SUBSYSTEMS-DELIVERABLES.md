@@ -50,17 +50,19 @@
 
 
 
-## 5.3.4 Sowing
+## 5.3.2 Sowing
 ![Exquisite Esboo](https://user-images.githubusercontent.com/96566603/153930609-289de1f2-12f1-4a07-b72f-62ba1726d30a.png)
 
-## 5.3.4 Sowing
+## 5.3.3 Storing
+![circuit diagram](https://user-images.githubusercontent.com/96565243/155380185-9a74e211-b89c-4c65-88b5-3a0191ba116f.png)
+
 
 # 5.4 Bill of materials
 |sl.no|Subsystems|Parts|Materials|Description|Quantity|
 |-----|----------|-----|---------|-----------|--------|
 |1|Movement|Chassie|acrylic or metal sheet|The main supporting frame|1|
 | | |Brackets|Metal or Brass| |5-6|
-| | |Drive motors| |30-60rpm|2|
+| | |Drive motors| |30-60rpm|1|
 | | |Clamps|Metal or Acrylic| |4-5|
 | | |Wheels|Metals|3in|4|
 |2|Sowing|wheel|acrylic|10 cm diameter|1|
@@ -68,6 +70,6 @@
 |||belt drives|||2|
 |||axle|acrylic or metal|14 cm-length and 1.4 cm-diameter|1|
 |3|Storing|Container|Acrylic Box,Acrylic sheets|20cmx15cmx20cm|1|
-| |     |Funnel|Steel funnel|6cm-Diameter,5cm tall,3cm stem|1|
+| |     |Funnel|Steel funnel|6cm-Diameter,8cm tall,6cm stem|1|
 | |     |screws ,bolts|-|2.5-3mm diameter|15-20|
 
