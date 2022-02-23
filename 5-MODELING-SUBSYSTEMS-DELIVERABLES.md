@@ -12,7 +12,7 @@
 ![WhatsApp Image 2022-02-15 at 8 05 06 AM](https://user-images.githubusercontent.com/96566603/153982545-94b985b9-d0dd-4cb4-967b-50e1ee7fc517.jpeg)
 
 ## 5.1.3 Storing
-
+![storage box 2](https://user-images.githubusercontent.com/96565243/155379783-4a8a469b-4fb6-4f02-8778-624fdcd776b2.png)
 ![funnel screenshot](https://user-images.githubusercontent.com/96565243/155369340-3960ad35-e5e3-4f07-b1c3-2c31bbf7a2af.png)
 ![storing metal sheet1](https://user-images.githubusercontent.com/96565243/155369360-ce66d6ae-f356-4d6c-843e-66498132d092.png)
 ![storing metal sheet 2](https://user-images.githubusercontent.com/96565243/155369382-73189c15-9db6-45ed-b2b4-0a495c98e20f.png)
