@@ -13,9 +13,10 @@
 
 ## 5.1.4 Sowing
 *Sowing* *wheel*
-![Sowing wheel manasi](https://user-images.githubusercontent.com/96566603/153921230-a120f54b-e1ba-4ac2-bacc-ba667538849b.jpg)
+![manasi](https://user-images.githubusercontent.com/96566603/155359288-5e15068b-1c7e-47c1-9edd-deee51015095.jpg)
 *Axle*
 ![axle of wheel](https://user-images.githubusercontent.com/96566603/153921289-89bf5052-e689-4cae-be41-cd7ea0c068b6.jpg)
+*belt*
 
 
 
