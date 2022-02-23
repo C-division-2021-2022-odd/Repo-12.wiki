@@ -68,7 +68,7 @@
 |2|Sowing|wheel|acrylic|10 cm diameter|1|
 | ||ldr sensor|||1|
 |||belt drives|||2|
-|||axle|acrylic or metal|14 cm-length and 1.4 cm-diameter|1|
+|||axle|acrylic or metal|17 cm-length and 1.4 cm-diameter|1|
 |3|Storing|Container|Acrylic Box,Acrylic sheets|20cmx15cmx20cm|1|
 | |     |Funnel|Steel funnel|6cm-Diameter,8cm tall,6cm stem|1|
 | |     |screws ,bolts|-|2.5-3mm diameter|15-20|
