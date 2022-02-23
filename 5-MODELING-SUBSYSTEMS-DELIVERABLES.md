@@ -17,7 +17,7 @@
 *Axle*
 ![axle of wheel](https://user-images.githubusercontent.com/96566603/153921289-89bf5052-e689-4cae-be41-cd7ea0c068b6.jpg)
 *belt*
-
+![manasi](https://user-images.githubusercontent.com/96566603/155359288-5e15068b-1c7e-47c1-9edd-deee51015095.jpg)
 
 
 
