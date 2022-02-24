@@ -33,6 +33,8 @@
 
 # 5.2 **Flowchart**
 ##  5.2.1 Movement:
+![Screenshot (21)](https://user-images.githubusercontent.com/96563745/155464724-b4489538-eca3-48d0-965b-ae26020251f2.png)
+
 
 
 ## 5.2.2 Storing:
