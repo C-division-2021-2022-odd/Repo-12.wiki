@@ -43,6 +43,8 @@
 ![Seed sowing flowchart (4)](https://user-images.githubusercontent.com/96566603/155361268-f2e48d49-e522-4e01-9a66-f88e8a363a29.jpeg)
 
 
+## 5.2.4 Digging and Covering:
+![image](https://user-images.githubusercontent.com/96572165/155460155-4722ca4f-fff5-4030-9937-8465be61b803.png)
 
 # 5.3 Circuit schematics
 ## 5.3.1 Movement
