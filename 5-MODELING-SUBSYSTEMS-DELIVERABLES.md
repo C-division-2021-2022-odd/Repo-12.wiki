@@ -8,7 +8,7 @@
 
 
 ## 5.1.2 Digging
-![dig](https://user-images.githubusercontent.com/96572165/155460786-03c44461-30f7-4229-b1a4-35434cbd4804.jpg)
+
 
 
 ## 5.1.3 Storing
