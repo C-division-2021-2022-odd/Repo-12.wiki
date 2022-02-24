@@ -9,6 +9,8 @@
 
 ## 5.1.2 Digging and Covering
 ![digging](https://user-images.githubusercontent.com/96572165/155461412-6af31a14-c64c-4827-a973-9e9da796be56.jpg)
+![3D model covering](https://user-images.githubusercontent.com/96572165/155461769-7a7ee904-3f8f-4855-81cf-e2db3edb9590.jpeg)
+
 
 
 
