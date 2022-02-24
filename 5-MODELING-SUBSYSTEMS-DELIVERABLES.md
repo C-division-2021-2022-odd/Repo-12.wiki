@@ -79,4 +79,8 @@
 |3|Storing|Container|Acrylic Box,Acrylic sheets|20cmx15cmx20cm|1|
 | |     |Funnel|Steel funnel|6cm-Diameter,8cm tall,6cm stem|1|
 | |     |screws ,bolts|-|2.5-3mm diameter|15-20|
-
+|4|Digging|rod|steel rod|-|1|
+          |screw and bolts|-|2.5-3mm diameter|2-4|
+|5|covering|rod|steel rod|-|2|
+           |plate|steel plate|-|1|
+           |screw and bolts|-|2.5-3mm diameter|2-4|
