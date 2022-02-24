@@ -8,6 +8,8 @@
 
 
 ## 5.1.2 Digging
+![digging](https://user-images.githubusercontent.com/96572165/155461412-6af31a14-c64c-4827-a973-9e9da796be56.jpg)
+
 
 
 
