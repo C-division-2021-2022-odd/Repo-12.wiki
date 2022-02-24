@@ -8,7 +8,8 @@
 
 
 ## 5.1.2 Digging
-![WhatsApp Image 2022-02-15 at 8 05 06 AM](https://user-images.githubusercontent.com/96566603/153982545-94b985b9-d0dd-4cb4-967b-50e1ee7fc517.jpeg)
+![dig](https://user-images.githubusercontent.com/96572165/155460786-03c44461-30f7-4229-b1a4-35434cbd4804.jpg)
+
 
 ## 5.1.3 Storing
 ![storage box 2](https://user-images.githubusercontent.com/96565243/155379783-4a8a469b-4fb6-4f02-8778-624fdcd776b2.png)
