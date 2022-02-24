@@ -16,7 +16,7 @@
 
 
 ## 5.1.3 Storing
-![storage box 2](https://user-images.githubusercontent.com/96565243/155379783-4a8a469b-4fb6-4f02-8778-624fdcd776b2.png)
+![storingbox22](https://user-images.githubusercontent.com/96565243/155475391-83b7c9a0-d600-4982-a4a5-b1188467c76d.png)
 ![funnel screenshot](https://user-images.githubusercontent.com/96565243/155369340-3960ad35-e5e3-4f07-b1c3-2c31bbf7a2af.png)
 ![storing metal sheet1](https://user-images.githubusercontent.com/96565243/155369360-ce66d6ae-f356-4d6c-843e-66498132d092.png)
 ![storing metal sheet 2](https://user-images.githubusercontent.com/96565243/155369382-73189c15-9db6-45ed-b2b4-0a495c98e20f.png)
