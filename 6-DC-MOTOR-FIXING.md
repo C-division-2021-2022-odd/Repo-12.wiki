@@ -16,7 +16,8 @@ Force involved is just the downward force(weight of the design)
 ---------------------------------------------------------------
 F=w*g(acceleration due to gravity=9.8m/s^2
 ------------------------------------------
-F=1970*10^-3*9.8
+F=1970 *10^-3 * 9.8
 ----------------
 F=19.306N
+---------
 Radius=
