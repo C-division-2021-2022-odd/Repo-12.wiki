@@ -17,6 +17,8 @@
 
 ## 5.1.3 Storing
 ![storing999](https://user-images.githubusercontent.com/96565243/156515104-58312784-ba26-4bb8-8f8c-be5c7d417833.png)
+![funnelnew](https://user-images.githubusercontent.com/96565243/156516120-07ae04da-6a87-45aa-ba3a-1b96f01f6e2e.png)
+
 
 
 ## 5.1.4 Sowing
