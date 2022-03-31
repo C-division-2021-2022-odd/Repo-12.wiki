@@ -29,6 +29,8 @@
 *belt*
 ![55](https://user-images.githubusercontent.com/96566603/155360453-b51d30f1-1e73-4052-ad9c-27b5c530ab30.jpg)
 
+Assembled bot
+![Assembly of robot](https://user-images.githubusercontent.com/96566603/161012185-5f9e2046-a531-437d-9c49-4b4c5faa6c9b.jpg)
 
 
 # 5.2 **Flowchart**
@@ -63,8 +65,6 @@
 ## 5.3.3 Storing
 ![circuit diagram](https://user-images.githubusercontent.com/96565243/155380185-9a74e211-b89c-4c65-88b5-3a0191ba116f.png)
 
-## 5.3.4
-![Assembly of robot](https://user-images.githubusercontent.com/96566603/161012185-5f9e2046-a531-437d-9c49-4b4c5faa6c9b.jpg)
 
 
 
